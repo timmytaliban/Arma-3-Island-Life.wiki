@@ -26,5 +26,5 @@ The New Life Rule (NLR) is the concept where once you die as the result of a rol
 * You may not return to your place of death until the roleplay scenario is effectively over. If the roleplay scenario is no longer relevant to the location of your death, you may return after a minimum of 5 minutes.
 
 * NLR does not absolve you of your past life in the following scenarios:
- * Ongoing/complex criminal dramas, such as gang wars.
- * Newly discovered crimes, even if they were committed in a past life.
+  * Ongoing/complex criminal dramas, such as gang wars.
+  * Newly discovered crimes, even if they were committed in a past life.
