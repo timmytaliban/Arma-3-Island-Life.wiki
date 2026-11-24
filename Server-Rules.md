@@ -74,3 +74,25 @@ There are multiple different coloured zones located across the map. Each zone ha
 
 # Police Rules
 ## General
+- All players must be members of the Discord server. Being present in one of the voice channels is strongly encouraged.
+- Corruption in any form is not tolerated. This includes accepting bribes, tipping off civilians, selling police equipment, etc.
+- Players may only use equipment that can be purchased from the police shops.
+- Players may not mix and match equipment or vehicles of different department/agency liveries.
+- Players must follow all laws, except when it interferes with the performance of their duties.
+- Players must use all in-game systems that exist for enforcing the law.
+- Players must explain all reasons or charges before detaining or arresting someone.
+- Players may only use lethal force in accordance with the "Use of Force" rule.
+
+## Use of Force
+- Players should aim to use only the bare minimum of force necessary to subdue a suspect, or resolve a situation.
+- Players must use non-lethal force when it is beyond reasonable to do so.
+- Players must consider other uses of force before resulting to lethal force, as long as it's reasonable to do so.
+- Players may use lethal force if another player's life is in immediate danger, OR if all other reasonable attempts of non-lethal force have failed to subdue a subject.
+  - Examples of lethal force is justified to subdue a non-compliant suspect: vehicle pursuit where spike strips and other means fail, barricaded suspect where CS gas doesn't force them out, etc.
+
+## Departments
+
+There are different police departments and agencies you can choose to roleplay as. You can purchase the corresponding license to get access to unique vehicles, equipment, and roleplay opportunities.
+
+- All departments have the same power to investigate, search, detain, and arrest players across the whole map, unless specified otherwise.
+- Players may not mix and match uniforms, equipment or vehicles from different departments.
