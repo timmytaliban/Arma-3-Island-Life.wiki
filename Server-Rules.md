@@ -31,11 +31,12 @@ The New Life Rule (NLR) is the concept where once you die as the result of a rol
 
 ## Violent and Criminal Roleplay
 
-Violent Roleplay is any involuntary roleplay scenario between civilians where this is a risk of life-or-death due to criminal demands. This includes robbing, kidnapping, and other violent activities. 
+Violent Roleplay is any involuntary roleplay scenario between civilians where this is a risk of life-or-death for a criminal demand. This includes robbing, kidnapping, and other violent activities.
 
 The following terms will be used: the attacker (the person(s) initiating the scenario), and the victim (the person(s) who are the target).
 
 - Violent activities against random players should be kept to a reasonable amount. Excessive or serial robbing, camping legal resource locations or stores, etc., can be disruptive to the server. **If we believe your actions are being disruptive to the server, then you will be instructed to tone it down. If you refuse, you may be punished.**
+  - This rule does not apply if the victim is actively engaging in criminal activity.
 
 - As an attacker, you must give your victim a reasonable demand to meet. This demand must include what your intentions are, and what the consequences are if they are not met.
   - For example, saying "This is a robbery! Hands up or die!" is a reasonable demand, as it clearly conveys the reality of the situation.
@@ -50,3 +51,6 @@ The following terms will be used: the attacker (the person(s) initiating the sce
 
 - As a victim, you are not required to surrender or "value your life". However, if you chose to do so, then the attacker must spare your life in accordance with the corresponding rule.
   - You may not retaliate as a victim if you choose to surrender until a minimum of 5 minutes.
+  - Faking surrendering is not tolerated.
+
+- Any player that witnesses or stumbles into a violent roleplay scenario can consider themselves initiated upon.
