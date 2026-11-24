@@ -59,7 +59,15 @@ The following terms will be used: the attacker (the person(s) initiating the sce
 
 There are multiple different coloured zones located across the map. Each zone has specific rules.
 
-### Green Zone
-Green Zones are safe zones. No roleplay, robbing, killing, etc. is allowed. Fleeing into a green zone is prohibited.
-### Blue Zones
-Blue Zones are police areas. These areas normally have restricted access to civilians. These zones may be fixed (spawn, jail, etc) or dynamic (crime scenes, martial law, etc).
+- Green Zones are safe zones. No roleplay, robbing, killing, etc. is allowed. 
+  - Fleeing into a green zone is prohibited.
+
+- Blue Zones are police restricted areas. Civilians are normally not permitted to enter these areas.
+  - These zones could be fixed (jail, police spawn, etc) or dynamic (crime scene, martial law, etc)
+  - Civilians in these zones may be searched or detained without reason, depending on the circumstances.
+
+- Orange Zones are criminal zones. These are areas with high expectations of criminal activity, and low expectations of normal civilian acitivity.
+  - The Police can search or detain anyone they see entering or leaving the orange zones.
+  - The threshold for civilians vs civilian violent roleplay is significantly reduced. However, being present in a criminal zone does not count as participating in criminal activity.
+
+- Red Zonea are kill-on-sight zones. These are usually restricted to special events only. Players may enter at their own risk. 
