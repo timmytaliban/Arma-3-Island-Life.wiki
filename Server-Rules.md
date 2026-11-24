@@ -70,4 +70,7 @@ There are multiple different coloured zones located across the map. Each zone ha
   - The Police can search or detain anyone they see entering or leaving the orange zones.
   - The threshold for civilians vs civilian violent roleplay is significantly reduced. However, being present in a criminal zone does not count as participating in criminal activity.
 
-- Red Zonea are kill-on-sight zones. These are usually restricted to special events only. Players may enter at their own risk. 
+- Red Zones are kill-on-sight zones. These are usually restricted to special events only. Players may enter at their own risk. 
+
+# Police Rules
+## General
