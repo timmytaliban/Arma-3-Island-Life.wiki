@@ -21,7 +21,7 @@ This is the official rules pages for our official server. We reserve the right t
 
 The New Life Rule (NLR) is the concept where once you die as the result of a roleplay situation, you respawn and begin a "new life".
 
-* **NLR only applies to cases you die as a direct result of a relevant roleplay scenario.** Accidental deaths do not nullify all other roleplay scenarios. However, incidental deaths may nullify the scenario depending on the context.
+* **NLR only applies to cases you die as a direct result of a relevant roleplay scenario.** Accidental deaths do not nullify roleplay scenarios. However, incidental deaths may nullify the scenario depending on the circumstances.
 
 * You may not return to your place of death until the roleplay scenario is effectively over. If the roleplay scenario is no longer relevant to the location of your death, you may return after a minimum of 5 minutes.
 
