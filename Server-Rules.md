@@ -44,3 +44,9 @@ The following terms will be used: the attacker (the person(s) initiating the sce
 - As an attacker, you must also give your victim reasonable time to react. What is reasonable ultimately depends on the circumstances.
   - For example, if your victim is inside a car and your demand requires him to exit the vehicle, then you must give reasonable time for them to exit the vehicle.
   - For example, if the victim is already moving, then they require a reasonable amount of time to stop.
+
+- As an attacker, if your victim chooses to surrender, then you may only rob whatever you initially demanded from them and any other illegal items you happen to find.
+  - For example, if you rob someone and they drop their gun on the ground, you can't take their money AND car AND/OR gun. But, if their gun is illegal, or you find drugs on them, you can take those too.
+
+- As a victim, you are not required to surrender or "value your life". However, if you chose to do so, then the attacker must spare your life in accordance with the corresponding rule.
+  - You may not retaliate as a victim if you choose to surrender until a minimum of 5 minutes.
