@@ -28,3 +28,19 @@ The New Life Rule (NLR) is the concept where once you die as the result of a rol
 * NLR does not absolve you of your past life in the following scenarios:
   * Ongoing/complex criminal dramas, such as gang wars.
   * Newly discovered crimes, even if they were committed in a past life.
+
+## Violent and Criminal Roleplay
+
+Violent Roleplay is any involuntary roleplay scenario between civilians where this is a risk of life-or-death due to criminal demands. This includes robbing, kidnapping, and other violent activities. 
+
+The following terms will be used: the attacker (the person(s) initiating the scenario), and the victim (the person(s) who are the target).
+
+- Violent activities against random players should be kept to a reasonable amount. Excessive or serial robbing, camping legal resource locations or stores, etc., can be disruptive to the server. **If we believe your actions are being disruptive to the server, then you will be instructed to tone it down. If you refuse, you may be punished.**
+
+- As an attacker, you must give your victim a reasonable demand to meet. This demand must include what your intentions are, and what the consequences are if they are not met.
+  - For example, saying "This is a robbery! Hands up or die!" is a reasonable demand, as it clearly conveys the reality of the situation.
+  - The bare minimum saying "Hands up or die!" is not considered a reasonable demand, due to its overuse and inability to convey the reality of the situation.
+
+- As an attacker, you must also give your victim reasonable time to react. What is reasonable ultimately depends on the circumstances.
+  - For example, if your victim is inside a car and your demand requires him to exit the vehicle, then you must give reasonable time for them to exit the vehicle.
+  - For example, if the victim is already moving, then they require a reasonable amount of time to stop.
