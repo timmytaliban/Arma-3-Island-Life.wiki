@@ -54,3 +54,12 @@ The following terms will be used: the attacker (the person(s) initiating the sce
   - Faking surrendering is not tolerated.
 
 - Any player that witnesses or stumbles into a violent roleplay scenario can consider themselves initiated upon.
+
+## Map Zones
+
+There are multiple different coloured zones located across the map. Each zone has specific rules.
+
+### Green Zone
+Green Zones are safe zones. No roleplay, robbing, killing, etc. is allowed. Fleeing into a green zone is prohibited.
+### Blue Zones
+Blue Zones are police areas. These areas normally have restricted access to civilians. These zones may be fixed (spawn, jail, etc) or dynamic (crime scenes, martial law, etc).
