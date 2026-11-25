@@ -92,7 +92,15 @@ There are multiple different coloured zones located across the map. Each zone ha
 
 ## Departments
 
-There are different police departments and agencies you can choose to roleplay as. You can purchase the corresponding license to get access to unique vehicles, equipment, and roleplay opportunities.
+There are different police departments and you can choose to roleplay as. You can purchase the corresponding license to get access to unique vehicles, equipment, and roleplay opportunities.
 
-- All departments have the same power to investigate, search, detain, and arrest players across the whole map, unless specified otherwise.
+- All departments have equal power to enforce the law, except when listed otherwise in this section of rules.
 - Players may not mix and match uniforms, equipment or vehicles from different departments.
+
+The different departments are as follows:
+  - Police Department: the default department.
+  - Sheriff Department: Unique uniforms, equipment, and vehicles for rural policing duties.
+  - The following departments are a work-in-progress:
+  - Highway Patrol
+  - Vice/Undercover
+  - SWAT 
