@@ -72,6 +72,16 @@ There are multiple different coloured zones located across the map. Each zone ha
 
 - Red Zones are kill-on-sight zones. These are usually restricted to special events only. Players may enter at their own risk. 
 
+## Police Events
+
+The Police may initiate special events according to their rules below.
+
+- Crime Scenes: Police may designate an area a crime scene using the in-game system. Civilians should avoid the area and may be arrested for interfering.
+
+- Police Raid: Police may raid a designated area by using the in-game system. Any civilians found within the area, or seen fleeing the area, may be searched and detained. Civilians should avoid the area and may be arrested for interfering.
+
+- Martial Law: Police may declare martial law in cases of civil unrest, threats to public safety, and extreme criminal activity. Civilians must avoid the martial law area (if local), or must 
+
 # Police Rules
 ## General
 - All players must be members of the Discord server. Being present in one of the voice channels is strongly encouraged.
@@ -115,16 +125,6 @@ The following departments exist:
   - Area of Responbility: All roadways and highways on the map.
   - Special/Unique Gear: Uniforms, Vehicles, and Equipment for traffic enforcement and high speed pursuits.
 
-- **Detective:**
-
-  - Detective is not a department, but rather a special license that gives you access to special equipment.
-
-  - As a Detective, your role is to investigate both normal and serious criminal activity and help your team arrest criminals.
-
-  - You get access to special equipment that can greatly influence investigations, such as GPS Tracker, DNA Kits, etc.
-
-  - You are required to wear a Police Vest if you choose to wear the plain cloth detective uniform.
-
 - **VICE (Undercover):**
 
   - VICE is not a department, but rather a special license that gives you access to play as an Undercover cop.
@@ -138,7 +138,6 @@ The following departments exist:
   - As VICE, you are not allowed to perform routine traffic stops or routine law enforcement if it doesn't relate to your suspects or investigation. Examples: no running speed traps, no traffic enforcement, etc.
 
   - Unless you are actively undercover, you must wear a police vest.
-
 
 - **SWAT**
 
@@ -154,4 +153,12 @@ The following departments exist:
     - Suppressors
     - Special-purpose SWAT Vehicles, such as the Bearcat and Ladder Truck.
 
+## Martial Law and Special Events
+
+By using the in-game systems, the follow
+
 # EMS and Fire Department
+
+## General
+
+ - Players must be in a 
