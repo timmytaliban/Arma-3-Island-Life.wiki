@@ -153,3 +153,5 @@ The following departments exist:
     - Machineguns
     - Suppressors
     - Special-purpose SWAT Vehicles, such as the Bearcat and Ladder Truck.
+
+# EMS and Fire Department
