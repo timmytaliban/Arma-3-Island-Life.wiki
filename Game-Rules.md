@@ -119,7 +119,7 @@ The following departments exist:
 
   - VICE/UC is not a department, but rather a special license that gives you access to play as an undercover cop.
 
-  - You may not play VICE as a lone wolf. At minimum, you require a fellow VICE partner. Ideally, you are undercover to help your team with catching criminals.
+  - You may not play VICE as a lone wolf. You require a fellow VICE partner. You may only play solo if there are 2 or more uniformed poplice players who are assisting you in a sting/bust.
 
   - VICE/UC should only be played on an as-needed basis. If you are ineffective as VICE, you may be ordered to return to another role.
 
