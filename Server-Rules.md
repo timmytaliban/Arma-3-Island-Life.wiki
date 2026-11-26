@@ -92,12 +92,12 @@ There are multiple different coloured zones located across the map. Each zone ha
 
 ## Departments
 
-There are different police departments and you can choose to roleplay as. You can purchase the corresponding license to get access to unique vehicles, equipment, and roleplay opportunities. All departments have equal power to enforce the law and arrest players across the whole map, _except when prohibited according to the rules below._
+There are different departments that you may roleplay as. You can purchase the corresponding license to get access to unique vehicles, equipment, and roleplay opportunities. Reminder: All departments have equal power to enforce the law and arrest players across the whole map, _except when prohibited according to the rules below._
 
-- Players may not mix and match uniforms, equipment or vehicles from different departments.
+The following departments exist:
 
-- Players must adhere to their department's area of responsibility (AOR) as much as reasonably possible.
-  - The following are reasons why players may deviate from their AOR:
-    - There is a small number of police players on, or no players in another department to reasonably enforce the law.
-    - Other players are requesting urgent assistance.
-    - A major crime or situation is ongoing that requires all hands on deck from the Police team.
+- Police Department: the default department, mainly focused on policing the city.
+- Sheriff Department: focused on policing outside the city and rural areas.
+- Highway Patrol: focused on traffic enforcement and high speed pursuits.
+- VICE/UC (Undercover): focused on investigations, drug & gun trafficking, and gang operations.
+- SWAT: focus on special weapons and tactics for high-risk situations.
