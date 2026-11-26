@@ -96,15 +96,36 @@ There are different departments that you may roleplay as. You can purchase the c
 
 The following departments exist:
 
-- **Police Department:** the default department.
+- **Police Department:**
 
-  - Main Area of Responsibility: The City.
-  - As this is the default department, there are no significant restrictions on the area of responsibility, as long as there is sufficient police prescense within the city.
+  - Type of department: normal
+  - Area of Responsibility: The City.
+  - Special/Unique Gear: None.
+  - Note: As this is the "default" department, there are no significant restrictions for playing outside the AOR.
 
-- **Sheriff Department:** focused on policing outside the city and rural areas.
+- **Sheriff Department:**
 
-- **Highway Patrol:** focused on traffic enforcement and high speed pursuits.
+  - Type of department: normal
+  - Area of Responsibility: Country Side / Rural Areas
+  - Special/Unique Gear: Uniforms, Vehicles.
 
-- **VICE/UC (Undercover):** focused on investigations, drug & gun trafficking, and gang operations.
+- **Highway Patrol:**
 
-- **SWAT:** focus on special weapons and tactics for high-risk situations.
+  - Type of department: normal
+  - Area of Responbility: Traffic Enforcement on Roads and Highways across the map.
+  - Special/Unique Gear: Uniforms, Vehicles, and Equipment for traffic enforcement and high speed pursuits.
+
+- **VICE/UC (Undercover):**
+
+  - Type of department: special
+  - Area of Responsibility: Special investigations and enforcement against drug, gun, and gang crimes.
+  - Special/Unique Gear: Uniforms, Vehicles and Equipment for undercover investigations and sting operations.
+
+  - While wearing an undercover uniforms, players are required to wear a police vest unless if not actively undercover.
+  - 
+
+- **SWAT:**
+
+  - Type of department: special
+  - Area of Responsibility: Use of Special Weapons and Tactics in high-risk police operations
+  - Special/Unique Gear: Uniforms, Vehicles, Equipment and Weapons.
