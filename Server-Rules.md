@@ -90,7 +90,7 @@ There are multiple different coloured zones located across the map. Each zone ha
 - Players may use lethal force if another player's life is in immediate danger, OR if all other reasonable attempts of non-lethal force have failed to subdue a subject.
   - Examples of lethal force is justified to subdue a non-compliant suspect: vehicle pursuit where spike strips and other means fail, barricaded suspect where CS gas doesn't force them out, etc.
 
-## Departments
+## Departments/Roles
 
 There are different departments that you may roleplay as. You can purchase the corresponding license to get access to unique vehicles, equipment, and roleplay opportunities. Reminder: All departments have equal power to enforce the law and arrest players across the whole map, _except when prohibited according to the rules below._
 
@@ -117,12 +117,12 @@ The following departments exist:
 
 - **VICE/UC (Undercover):**
 
-  - Type of department: special
-  - Area of Responsibility: Special investigations and enforcement against drug, gun, and gang crimes.
-  - Special/Unique Gear: Uniforms, Vehicles and Equipment for undercover investigations and sting operations.
+  - VICE/UC is not a department, but rather a special license that gives you access to play as an undercover cop.
 
-  - While wearing an undercover uniforms, players are required to wear a police vest unless if not actively undercover.
-  - 
+  - You may not play VICE as a lone wolf. At minimum, you require a fellow VICE partner. Ideally, you are undercover to help your team with catching criminals.
+
+  - VICE/UC should only be played on an as-needed basis. If you are ineffective as VICE, you may be ordered to return to another role.
+
 
 - **SWAT**
 
