@@ -119,9 +119,13 @@ The following departments exist:
 
   - VICE/UC is not a department, but rather a special license that gives you access to play as an undercover cop.
 
+  - The main goal of VICE is to combat serious crime, such as gun/drug smuggling, gang activity, or other illegal activity through undercover means.
+
   - You may not play VICE as a lone wolf. You require a fellow VICE partner. You may only play solo if there are 2 or more uniformed poplice players who are assisting you in a sting/bust.
 
-  - VICE/UC should only be played on an as-needed basis. If you are ineffective as VICE, you may be ordered to return to another role.
+  - VICE should only be played on an as-needed basis. If you are ineffective as VICE, you may be ordered to return to another role.
+
+  - As VICE, you are not allowed to perform routine traffic stops or routine law enforcement if it doesn't relate to your suspects or investigation. Examples: no running speed traps, no traffic enforcement, etc.
 
 
 - **SWAT**
