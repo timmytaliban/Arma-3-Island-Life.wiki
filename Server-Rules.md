@@ -124,8 +124,15 @@ The following departments exist:
   - While wearing an undercover uniforms, players are required to wear a police vest unless if not actively undercover.
   - 
 
-- **SWAT:**
+- **SWAT**
 
-  - Type of department: special
-  - Area of Responsibility: Use of Special Weapons and Tactics in high-risk police operations
-  - Special/Unique Gear: Uniforms, Vehicles, Equipment and Weapons.
+  - SWAT is not a department, but rather a special license that gives access to the special weapons and equipment.
+
+  - The player is expected to respond and fulfill the SWAT role on an as-needed basis. When the player is not busy as SWAT, they are expected to be playing a normal role. If there is significant criminal activity or major police operation, then they may play a permanent SWAT role.
+  
+  - The following items may not be used without justification:
+
+    - Explosives, Rocket Launchers, and other special weapons
+    - Sniper Rifles
+    - Machineguns
+    - Special-purpose SWAT Vehicles, such as the Bearcat and Ladder Truck.
