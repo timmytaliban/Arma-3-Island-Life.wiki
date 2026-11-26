@@ -1,13 +1,13 @@
 # Introduction
 
-This is the official rules pages for our official server. We reserve the right to enforce the rules as we see fit. If you are a server owner, we cnourage you to use our rules as a template, or as inspiration for your own rules.
+This is the official rules pages for our official server. We reserve the right to enforce the rules as we see fit, and we always have the final say in how things go. If you are a server owner, we encourage you to use our rules as inspiration for your own rules.
 
 # General Rules
 
 * Be respectful to all others. Excessive flaming, discrimination, harassment, or racism will not be tolerated.
 * No cheating. Bad sportsmanship will not be tolerated. This includes abusing bugs, glitches, duping, and excessive trolling.
 * Players must have legible and pronounceable names. There is no need to follow a "first name - last name" format, however your name cannot be total gibberish. You must use only latin characters and numbers, no other languages are allowed.
-* Using a microphone is not mandatory, but strongly encouraged. We do not force text chat usage.
+* Using a microphone is not mandatory, but is strongly encouraged. We do not force text chat usage.
 
 # Roleplay Rules
 
@@ -15,7 +15,7 @@ This is the official rules pages for our official server. We reserve the right t
 
 * Random Deathmatching is not tolerated.
 * Vehicle Deathmatching is not tolerated, except in the context of vehicle pursuits. However, intentional abuse of the physics system will result in punishment.
-* Impersonating the Police, Fire/EMS, or Staff team is prohibited. Regarding police impersonation, stealing and using police vehicle is permitted. However, performing fake traffic stops or roadblocks on civilians is not permitted, unless you have substantial roleplay reason to do so.
+* Impersonating the Police, Fire/EMS, or Staff team is prohibited. Regarding police impersonation, stealing and using police vehicle is permitted. However, performing fake traffic stops or roadblocks on civilians is not permitted, unless you have a substantial roleplay reason to do so.
 
 ## New Life Rule
 
@@ -92,15 +92,12 @@ There are multiple different coloured zones located across the map. Each zone ha
 
 ## Departments
 
-There are different police departments and you can choose to roleplay as. You can purchase the corresponding license to get access to unique vehicles, equipment, and roleplay opportunities.
+There are different police departments and you can choose to roleplay as. You can purchase the corresponding license to get access to unique vehicles, equipment, and roleplay opportunities. All departments have equal power to enforce the law and arrest players across the whole map, _except when prohibited according to the rules below._
 
-- All departments have equal power to enforce the law, except when listed otherwise in this section of rules.
 - Players may not mix and match uniforms, equipment or vehicles from different departments.
 
-The different departments are as follows:
-  - Police Department: the default department.
-  - Sheriff Department: Unique uniforms, equipment, and vehicles for rural policing duties.
-  - The following departments are a work-in-progress:
-  - Highway Patrol
-  - Vice/Undercover
-  - SWAT 
+- Players must adhere to their department's area of responsibility (AOR) as much as reasonably possible.
+  - The following are reasons why players may deviate from their AOR:
+    - There is a small number of police players on, or no players in another department to reasonably enforce the law.
+    - Other players are requesting urgent assistance.
+    - A major crime or situation is ongoing that requires all hands on deck from the Police team.
