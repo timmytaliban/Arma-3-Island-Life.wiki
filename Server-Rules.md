@@ -135,4 +135,5 @@ The following departments exist:
     - Explosives, Rocket Launchers, and other special weapons
     - Sniper Rifles
     - Machineguns
+    - Suppressors
     - Special-purpose SWAT Vehicles, such as the Bearcat and Ladder Truck.
