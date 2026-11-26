@@ -96,8 +96,12 @@ There are different departments that you may roleplay as. You can purchase the c
 
 The following departments exist:
 
-- Police Department: the default department, mainly focused on policing the city.
-- Sheriff Department: focused on policing outside the city and rural areas.
-- Highway Patrol: focused on traffic enforcement and high speed pursuits.
-- VICE/UC (Undercover): focused on investigations, drug & gun trafficking, and gang operations.
-- SWAT: focus on special weapons and tactics for high-risk situations.
+- **Police Department:** the default department, mainly focused on policing the city.
+
+- **Sheriff Department:** focused on policing outside the city and rural areas.
+
+- **Highway Patrol:** focused on traffic enforcement and high speed pursuits.
+
+- **VICE/UC (Undercover):** focused on investigations, drug & gun trafficking, and gang operations.
+
+- **SWAT:** focus on special weapons and tactics for high-risk situations.
