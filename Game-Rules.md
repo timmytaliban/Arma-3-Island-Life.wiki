@@ -98,34 +98,46 @@ The following departments exist:
 
 - **Police Department:**
 
-  - Type of department: normal
-  - Area of Responsibility: The City.
+  - Role: City Police.
+  - Main Area of Responsibility: The City and outskirts.
   - Special/Unique Gear: None.
   - Note: As this is the "default" department, there are no significant restrictions for playing outside the AOR.
 
 - **Sheriff Department:**
 
-  - Type of department: normal
-  - Area of Responsibility: Country Side / Rural Areas
+  - Role: County Sheriff.
+  - Main Area of Responsibility: Towns, Villages, Rural Areas outside the City, and the city outskirts.
   - Special/Unique Gear: Uniforms, Vehicles.
 
 - **Highway Patrol:**
 
-  - Type of department: normal
-  - Area of Responbility: Traffic Enforcement on Roads and Highways across the map.
+  - Role: Special Traffic and Pursuit Enforcement.
+  - Area of Responbility: All roadways and highways on the map.
   - Special/Unique Gear: Uniforms, Vehicles, and Equipment for traffic enforcement and high speed pursuits.
 
-- **VICE/UC (Undercover):**
+- **Detective:**
 
-  - VICE/UC is not a department, but rather a special license that gives you access to play as an undercover cop.
+  - Detective is not a department, but rather a special license that gives you access to special equipment.
 
-  - The main goal of VICE is to combat serious crime, such as gun/drug smuggling, gang activity, or other illegal activity through undercover means.
+  - As a Detective, your role is to investigate both normal and serious criminal activity and help your team arrest criminals.
 
-  - You may not play VICE as a lone wolf. You require a fellow VICE partner. You may only play solo if there are 2 or more uniformed poplice players who are assisting you in a sting/bust.
+  - You get access to special equipment that can greatly influence investigations, such as GPS Tracker, DNA Kits, etc.
+
+  - You are required to wear a Police Vest if you choose to wear the plain cloth detective uniform.
+
+- **VICE (Undercover):**
+
+  - VICE is not a department, but rather a special license that gives you access to play as an Undercover cop.
+
+  - The goal of VICE is to combat serious crimes, such as gun/drug smuggling, gang activity, etc. through undercover operations.
+
+  - You may not play VICE as a lone wolf. You require a fellow VICE partner. You may only play solo if there are 2 or more uniformed poplice players who are dedicated to assisting you in a sting/bust operations.
 
   - VICE should only be played on an as-needed basis. If you are ineffective as VICE, you may be ordered to return to another role.
 
   - As VICE, you are not allowed to perform routine traffic stops or routine law enforcement if it doesn't relate to your suspects or investigation. Examples: no running speed traps, no traffic enforcement, etc.
+
+  - Unless you are actively undercover, you must wear a police vest.
 
 
 - **SWAT**
