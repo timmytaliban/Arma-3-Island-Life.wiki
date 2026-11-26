@@ -80,7 +80,7 @@ The Police may initiate special events according to their rules below.
 
 - Police Raid: Police may raid a designated area by using the in-game system. Any civilians found within the area, or seen fleeing the area, may be searched and detained. Civilians should avoid the area and may be arrested for interfering.
 
-- Martial Law: Police may declare martial law in cases of civil unrest, threats to public safety, and extreme criminal activity. Civilians must avoid the martial law area (if local), or must 
+- Martial Law: Police may declare martial law in cases of civil unrest, threats to public safety, and extreme criminal activity. Civilians must avoid the martial law area (if local), or must seek refuge in their homes or in a safe zone. You may be killed on sight if armed.
 
 # Police Rules
 ## General
@@ -162,3 +162,27 @@ By using the in-game systems, the follow
 ## General
 
  - Players must be in a 
+
+# Gang Rules
+
+ - Gangs are limited to 5 online players at a time. You may not make sister gangs or allied gangs to circumvent this rule.
+ - Gang Members must wear some sort of uniform. This could be a common colour theme, common camo, same vehicle colour, etc.
+
+## Mutual Protection / Initiation
+
+ - If one gang member is initiated upon, all other gang members can come to their aid.
+ - The initial gang member and fellow gang members must be wearing the same uniform for this to be valid.
+ - Each gang member has only one life to help their fellow gang member. If they die, they must follow NLR. This does not apply to gang wars.
+
+
+## Gang Areas
+
+ - Gang Areas are criminal zones. The threshold to initiate violent roleplay in a gang area is substantially reduced.
+ - Gang Areas can be captured by interacting with the flag located on the marker.
+ - Once a gang area is captured, you control the area and initiate any violent roleplay on any tresspassers.
+ - To defend your gang area, you may kill-on-sight any tresspassers who are attempting to capture it.
+
+## Gang Wars
+
+ - Gangs can declare war on each other by uisng the in-game system.
+ - 
