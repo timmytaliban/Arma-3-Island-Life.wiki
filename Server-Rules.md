@@ -96,7 +96,10 @@ There are different departments that you may roleplay as. You can purchase the c
 
 The following departments exist:
 
-- **Police Department:** the default department, mainly focused on policing the city.
+- **Police Department:** the default department.
+
+  - Main Area of Responsibility: The City.
+  - As this is the default department, there are no significant restrictions on the area of responsibility, as long as there is sufficient police prescense within the city.
 
 - **Sheriff Department:** focused on policing outside the city and rural areas.
 
